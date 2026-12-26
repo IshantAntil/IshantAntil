@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Ishant</h1>
-<h3 align="center">Junior Software Developer from Brampton, Canada</h3>
+<h3 align="center">Software Developer</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=IshantAntil&label=Profile%20views&color=0e75b6&style=flat&base=80" alt="IshantAntil profile views" />
@@ -9,7 +9,7 @@
 - 🌱 I'm currently learning **AI/ML**
 - 💬 Ask me about **Python, Java, SQL, Flask, Playwright and pytest**
 - 📫 Reach me on **[LinkedIn](https://www.linkedin.com/in/ishant-ishant-cs)**
-- 💼 Open to **junior developer, QA tester and IT support roles in Canada**
+- 💼 Open to **developer, QA tester and IT support roles**
 
 ## 🛠️ Tech Stack
 
