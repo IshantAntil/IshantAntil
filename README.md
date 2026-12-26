@@ -2,7 +2,7 @@
 <h3 align="center">Junior Software Developer from Brampton, Canada</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=IshantAntil&label=Profile%20views&color=0e75b6&style=flat" alt="IshantAntil profile views" />
+  <img src="https://komarev.com/ghpvc/?username=IshantAntil&label=Profile%20views&color=0e75b6&style=flat&base=80" alt="IshantAntil profile views" />
 </p>
 
 - 🔭 I'm currently working on **REST APIs, QA automation and product-data tools**
