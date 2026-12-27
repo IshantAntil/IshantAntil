@@ -60,3 +60,7 @@
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
+
+
+## Testing focus
+Writing tests for the failure paths too — empty updates, missing records, bad input — not only the happy path.
